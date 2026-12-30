@@ -1,7 +1,7 @@
 "use client";
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabase";
-import { Activity, ArrowUpRight, Bot, Brain, CalendarClock, Check, ChevronDown, CircleHelp, Command, Crown, FileText, FolderKanban, Gauge, Goal, LayoutDashboard, LogOut, Menu, MessageSquare, Network, Plus, Send, Settings, ShieldCheck, Sparkles, Users, X } from "lucide-react";
+import { Activity, ArrowUpRight, Bot, Brain, CalendarClock, Check, ChevronDown, CircleHelp, Command, Crown, FileText, FolderKanban, Gauge, Goal, LayoutDashboard, Lightbulb, LogOut, Menu, MessageSquare, Network, Plus, PlugZap, Send, Settings, ShieldCheck, Sparkles, Users, X } from "lucide-react";
 
 type Section = "Overview" | "CEO Chat" | "Tasks" | "Memory" | "Activity" | "Goals" | "Ideas" | "Network" | "Library" | "Spaces" | "Connectors" | "Settings";
 type Msg = { role: "user" | "assistant"; content: string };
